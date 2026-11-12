@@ -30,7 +30,6 @@
 
 🔹 **CodeSprints** - Many project with use vue/tauri or games in one place https://github.com/CodeSprints
 
-🔹 **RyzeSpace** – C2C server resource rental platform   https://ryzespace.com/ | https://github.com/ryzespace
 
 ---
 
