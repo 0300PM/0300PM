@@ -30,7 +30,7 @@
 
 🔹 **PYFactory** – Game in pygame inspired factorio
 
-🔹 **CodeSprints** - Many project with use vue/tauri or games in one place https://github.com/CodeSprints
+🔹 **Awaked studios** - Organization with my modification for Minecraft.
 
 
 ---
