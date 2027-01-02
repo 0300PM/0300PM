@@ -30,7 +30,7 @@
 
 🔹 **PYFactory** – Game in pygame inspired factorio
 
-🔹 **Awaked studios** - Organization with my modification for Minecraft.
+🔹 **Awaked studios** - Organization with my modification for Minecraft. https://github.com/orgs/Awaking-Studios/repositories
 
 
 ---
